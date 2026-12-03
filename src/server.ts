@@ -1,7 +1,8 @@
 import app from "./app"
+import config from "./config"
 import { initDB } from "./config/db"
 
-const port = process.env.PORT || 3000
+const port = config.port || 3000
 
 
 
