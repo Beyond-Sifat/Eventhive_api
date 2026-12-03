@@ -95,16 +95,17 @@ const loginUser = async (payload: {
 
     // Generate JWT
     const jwtPayload = {
-        id: user.rows[0].id,
-        role: user.rows[0].role
-    };
+    id: user.id,
+    role: user.role
+};
 
     const token = jwt.sign(
-        jwtPayload, config.jwt_secret,
-        {
-            expiresIn: config.jwt_expires_in as SignOptions["expiresIn"]
-        }
-    );
+    jwtPayload,
+    config.jwt_secret,
+    {
+        expiresIn: "7d"
+    }
+);
 
     // Return token and safe user information
     return {
