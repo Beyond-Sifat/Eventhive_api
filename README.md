@@ -123,14 +123,6 @@ The API will be available at:
 http://localhost:3000
 ```
 
-## API Documentation
-
-Base URL:
-
-```text
-/api/v1
-```
-
 ### Authentication Endpoints
 
 | Method | Endpoint | Description | Access |
@@ -179,12 +171,15 @@ The system uses role-based authorization to restrict certain operations.
 The project uses PostgreSQL with three main tables:
 
 ### Users
+
 Stores user information, including name, email, hashed password, and role.
 
 ### Events
+
 Stores event information, including title, description, category, date, location, total seats, available seats, price, and organizer ID.
 
 ### Bookings
+
 Stores booking information, including event ID, attendee ID, number of tickets, total price, and booking status.
 
 ## Error Handling
@@ -198,6 +193,12 @@ The API returns appropriate HTTP status codes and JSON responses for different s
 - `403` - Access forbidden.
 - `404` - Resource not found.
 - `409` - Conflict, such as an already-cancelled booking.
+
+## Technical Q&A Video
+
+[JWT](https://drive.google.com/file/d/1RZVzb3hoEARA3JFnFH8bHPPTrv6pVu_e/view?usp=sharing)
+
+[RBAC](https://drive.google.com/file/d/19iYhjDCNFW0U_Gxl3PVgigDUgffTWwnC/view?usp=sharing)
 
 ## Author
 
